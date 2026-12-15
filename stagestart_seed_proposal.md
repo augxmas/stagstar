@@ -1,4 +1,4 @@
-# Starge 정책 자금 지원 관련
+# StageStar 정책 자금 지원 관련
 ## 추진방향
 - Content, 의료 모두 벤쳐, 기술보증 지원(2Track)
 
